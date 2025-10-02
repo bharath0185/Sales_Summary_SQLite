@@ -41,7 +41,7 @@ The goal is to extract simple insights such as total quantity sold and total rev
 ---
 
 ## How to Run
-1. Open the Jupyter Notebook `sales_summary_task7.ipynb`.  
+1. Open the Jupyter Notebook `sales_summary.ipynb`.  
 2. Run all cells sequentially:  
    - Step 1: Create SQLite database and insert sample data  
    - Step 2: Run SQL queries and display results  
@@ -51,9 +51,9 @@ The goal is to extract simple insights such as total quantity sold and total rev
 ---
 
 ## Deliverables
-- `sales_summary_task7.ipynb` – Notebook with Python + SQL queries  
+- `sales_summary.ipynb` – Notebook with Python + SQL queries  
 - `sales_data.db` – SQLite database file  
-- `sales_chart.png` (optional) – Bar chart of revenue per product  
+- `sales_summary.pdf` (optional) – Bar chart of revenue per product  
 
 ---
 
